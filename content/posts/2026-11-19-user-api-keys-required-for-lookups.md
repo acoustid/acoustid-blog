@@ -32,9 +32,10 @@ If you maintain an application:
 If you use an application like this, sign in at acoustid.org, generate a key and paste it in. If you
 have ever submitted fingerprints, you already have one.
 
-Later on, high traffic open source applications will be able to opt in to user keys that are tied to
-their application key, so that a key a user generates for one application cannot be used with
-another. This will work something like OAuth, with a consent screen where the user approves the
-application by name. If you maintain such an application and want this, get in touch.
+Applications will also be able to get a user key without the user copying anything. The application
+shows a link or a short code, the user signs in at acoustid.org, sees which application is asking and
+approves it, and the key starts working. A key obtained this way only works with the application that
+asked for it. This is being built now, and you can follow the progress in
+[acoustid-server#297](https://github.com/acoustid/acoustid-server/issues/297).
 
 This does not change the submission API.
