@@ -29,6 +29,9 @@ If you maintain an application:
 2. Send it as the `user` parameter on `/v2/lookup`, alongside your `client` key.
 3. Keep your application key. It is still required.
 
+If you maintain an application and genuinely cannot make this change before January 1, get in touch
+at [info@acoustid.org](mailto:info@acoustid.org).
+
 If you use an application like this, sign in at acoustid.org, generate a key and paste it in. If you
 have ever submitted fingerprints, you already have one.
 
